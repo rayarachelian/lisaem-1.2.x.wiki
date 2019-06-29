@@ -1,4 +1,4 @@
-This assumes the current 3.1.2 release, change the VER below to match whatever version you're using.
+This assumes the current 3.1.2 release, and that you're running on some Unixen like Linux; change the VER below to match whatever version you're using.
 Download and extract that version in the current directory and run these commands.
 
 ```
