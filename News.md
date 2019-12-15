@@ -2,6 +2,8 @@
 
 ## News:
 
+2019.12.15 I'm moving LisaEm to https://github.com/rayarachelian/lisaem please see the README.md
+
 2019.09.29 This is a developer grade preview, you can expect tons of bugs and incomplete features, likely it will turn into a release in a month or two depending on free time, etc.
 
 This is a bit of a rant here as I've not worked out all the details of all the moving pieces yet as well as to explain some of the decisions made, etc.
